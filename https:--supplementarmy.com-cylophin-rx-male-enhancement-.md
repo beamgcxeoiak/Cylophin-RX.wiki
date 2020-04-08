@@ -1,0 +1,3 @@
+The message of Brueggemann appears clear to me: The forces of records and the requirement of fidelity to the gospel are calling on each congregation, every Sunday school <a href="https://supplementarmy.com/cylophin-rx-male-enhancement/">Cylophin RX</a> elegance, each prayer institution, and every American to speak out and observe phrases with courageous action. References: Madeleine Albright with Bill Woodward, Fascism: A Warning. New York: HarperColins Publishers, . Walter Brueggemann, Interrupting Silence: 
+
+[https://supplementarmy.com/cylophin-rx-male-enhancement/](https://supplementarmy.com/cylophin-rx-male-enhancement/)
